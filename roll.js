@@ -48,21 +48,37 @@ document.querySelector("#play").addEventListener("click", () => {
   combined = roll1 + roll
   if (pick === "odd") {
   if (combined % 2 !== 0) {
-    balance += stake
+  balance += stake
+  resultEl.textContent = `You gained ${stake} demo points.`;
+  } else {
+  balance -= stake
+  resultEl.textContent = `You lost ${stake} demo points.`;
   }} else if (pick === "even") {
   if (combined % 2 === 0) {
-    balance += stake
+  balance += stake
+    resultEl.textContent = `You gained ${stake} demo points.`;
+  } else {
+  balance -= stake
+  resultEl.textContent = `You lost ${stake} demo points.`;
   }} else if (pick === "7") {
   if (combined == 7) {
-    balance += stake
+  balance += stake
+  resultEl.textContent = `You gained ${stake} demo points.`;
+  } else {
+  balance -= stake
+  resultEl.textContent = `You lost ${stake} demo points.`;
   }} else if (pick === "11") {
   if (combined === 11) {
-    balance += stake
+  balance += stake
+  resultEl.textContent = `You gained ${stake} demo points.`;
+  } else {
+  balance -= stake
+  resultEl.textContent = `You lost ${stake} demo points.`;
   }} else {
   pass
   }; 
   showBalance();
-  resultEl.textContent = `Your guess pick was ${roll}. You lost ${stake} demo points.`;
+
 
 });
 
