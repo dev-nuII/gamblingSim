@@ -37,11 +37,18 @@ document.querySelector("#play").addEventListener("click", () => {
   }
 
   const roll = Math.floor(Math.random() * 6) + 1;
+  const roll1 = Math.floor(Math.random() * 6) + 1;
 
   if (skewpick1 === roll) {
     balance += stake;
     resultEl.textContent = `It landed ${roll}. You gained ${stake} demo points.`;
   } else if (pick === roll) {
+    balance += stake;
+    resultEl.textContent = `It landed ${roll}. You gained ${stake} demo points.`;
+  } else if (pick === roll1) {
+    balance += stake;
+    resultEl.textContent = `It landed ${roll}. You gained ${stake} demo points.`;
+  } else if (pick === roll1) {
     balance += stake;
     resultEl.textContent = `It landed ${roll}. You gained ${stake} demo points.`;
   } else {
