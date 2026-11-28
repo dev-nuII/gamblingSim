@@ -10,7 +10,7 @@ function showBalance() {
 
 document.querySelector("#play").addEventListener("click", () => {
   const stake = Number(document.querySelector("#stake").value);
-  const pick = document.querySelector("#pick").value;
+  const pick = Number(document.querySelector("#pick").value);
 
   if (!Number.isInteger(stake) || stake < 1 || stake > 10) {
     resultEl.textContent = "Choose between 1 and 10 points.";
@@ -22,16 +22,14 @@ document.querySelector("#play").addEventListener("click", () => {
     return;
   }
 
-  const rollthedice = Math.random() < 0.166666667 ? "1" : "2" : "3" : "4" : "5" : "6";
+  const roll = Math.floor(Math.random() * 6) + 1;
 
-  if (pick === flip) {
+  if (pick === roll) {
     balance += stake;
-    resultEl.textContent =
-      `It landed ${flip}. You gained ${stake} demo points.`;
+    resultEl.textContent = `It landed ${roll}. You gained ${stake} demo points.`;
   } else {
     balance -= stake;
-    resultEl.textContent =
-      `It landed ${flip}. You lost ${stake} demo points.`;
+    resultEl.textContent = `It landed ${roll}. You lost ${stake} demo points.`;
   }
 
   showBalance();
