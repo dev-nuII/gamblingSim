@@ -21,7 +21,6 @@ document.querySelector("#play").addEventListener("click", () => {
   do {
   skewroll = Math.random() * 2 - 1; // range: [-1, 1)
 } while (skewroll === 0);
-  pass;
    const skewpick1 = pick + skewroll;
   if (!Number.isInteger(stake) || stake < 1 || stake > 10) {
     resultEl.textContent = "Choose between 1 and 10 points.";
