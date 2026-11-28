@@ -1,12 +1,18 @@
 const STARTING_POINTS = 1;
 let balance = STARTING_POINTS;
+let debt = 0;
 
 const balanceEl = document.querySelector("#balance");
 const resultEl = document.querySelector("#result");
+const debtEl = document.querySelector("#debt");
 
 function showBalance() {
   balanceEl.textContent = balance;
 }
+function showDebt() {
+  debtEl.textContent = debt;
+}
+
 
 document.querySelector("#play").addEventListener("click", () => {
   const stake = Number(document.querySelector("#stake").value);
@@ -20,6 +26,7 @@ document.querySelector("#play").addEventListener("click", () => {
   if (stake > balance) {
     resultEl.textContent = "Not enough demo points. Luckily, you will take a loan because im so generous.";
     balance = +50
+    showDebt();
     showBalance();
     return;
   }
