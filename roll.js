@@ -1,4 +1,4 @@
-const STARTING_POINTS = 100;
+const STARTING_POINTS = 1;
 let balance = STARTING_POINTS;
 
 const balanceEl = document.querySelector("#balance");
@@ -18,7 +18,8 @@ document.querySelector("#play").addEventListener("click", () => {
   }
 
   if (stake > balance) {
-    resultEl.textContent = "Not enough demo points. Reset the demo to start over.";
+    resultEl.textContent = "Not enough demo points. Luckily, you will take a loan because im so generous.";
+    STARTING_POINTS = +50
     return;
   }
 
