@@ -26,6 +26,7 @@ document.querySelector("#play").addEventListener("click", () => {
   if (stake > balance) {
     resultEl.textContent = "Not enough demo points. Luckily, you will take a loan because im so generous.";
     balance = +50
+    debt = +50
     showDebt();
     showBalance();
     return;
