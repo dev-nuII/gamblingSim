@@ -5,6 +5,8 @@ let debt = 0;
 const balanceEl = document.querySelector("#balance");
 const resultEl = document.querySelector("#result");
 const debtEl = document.querySelector("#debt");
+const bonus = 0
+let combined
 
 function showBalance() {
   balanceEl.textContent = balance;
@@ -16,17 +18,9 @@ function showDebt() {
 
 document.querySelector("#play").addEventListener("click", () => {
   const stake = Number(document.querySelector("#stake").value);
-  const pick = Number(document.querySelector("#pick").value);
-  let skewroll
-  do {
-  skewroll = Math.random() * 2 - 1; // range: [-1, 1)
-} while (skewroll === 0);
-   const skewpick1 = pick + skewroll;
-  if (!Number.isInteger(stake) || stake < 1 || stake > 10) {
-    resultEl.textContent = "Choose between 1 and 10 points.";
-    return;
+  const pick = document.querySelector("#pick").value;
   }
-
+                                                 
   if (stake > balance) {
     resultEl.textContent = "Not enough demo points. Luckily, you will take a loan because im so generous.";
     balance = +50
@@ -51,6 +45,25 @@ document.querySelector("#play").addEventListener("click", () => {
   }
 
   showBalance();
+  combined = roll1 + roll
+  if (pick === "odd") {
+  if (combined % 2 !== 0) {
+    balance += stake
+  }} else if (pick === "even") {
+  if (combined % 2 === 0) {
+    balance += stake
+  }} else if (pick === "7") {
+  if (combined == 7) {
+    balance += stake
+  }} else if (pick === "11") {
+  if (combined === 11) {
+    balance += stake
+  }} else {
+  pass
+  }; 
+  showBalance();
+  resultEl.textContent = `Your guess pick was ${roll}. You lost ${stake} demo points.`;
+
 });
 
 document.querySelector("#reset").addEventListener("click", () => {
