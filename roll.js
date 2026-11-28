@@ -45,7 +45,14 @@ document.querySelector("#play").addEventListener("click", () => {
   } else if (pick === roll) {
     balance += stake;
     resultEl.textContent = `It landed ${roll}. You gained ${stake} demo points.`;
-  } else if (pick === roll1) {
+  }  else {
+    balance -= stake;
+    resultEl.textContent = `It landed ${roll}. You lost ${stake} demo points.`;
+  }
+
+  showBalance();
+
+   if (pick === roll1) {
     balance += stake;
     resultEl.textContent = `It landed ${roll}. You gained ${stake} demo points.`;
   } else if (pick === roll1) {
@@ -55,7 +62,6 @@ document.querySelector("#play").addEventListener("click", () => {
     balance -= stake;
     resultEl.textContent = `It landed ${roll}. You lost ${stake} demo points.`;
   }
-
   showBalance();
 });
 
