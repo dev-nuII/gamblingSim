@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dice Rolling Sim</title>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Dice Rolling Sim</h1>
+    <p>This is a simulation. Points have no cash value and cannot be bought or redeemed.</p>
+
+    <p>Play points: <strong id="balance">100</strong></p>
+
+    <label for="pick">Pick a side:</label>
+    <select id="pick">
+      <option value="one">1</option>
+      <option value="two">2</option>
+      <option value="three">3</option>
+      <option value="four">4</option>
+      <option value="five">5</option>
+      <option value="six">6</option>
+      <option value="allodds">all odds</option>
+      <option value="allevens">all evens</option>
+      <option value="onethreeandfives">numbers 1, 3 and 5</option>
+      <option value="twofourandsixes">numbers 2, 4 and 6</option>
+    </select>
+
+    <label for="stake">Points to play (1–10):</label>
+    <input id="stake" type="number" min="1" max="10" value="1">
+
+    <button id="play">Roll the Dice</button>
+    <button id="reset">Reset demo</button>
+
+    <p id="result" aria-live="polite"></p>
+  </main>
+</body>
+</html>
